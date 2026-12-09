@@ -1,0 +1,184 @@
+Privacy Policy
+Hindi Panchang Calendar 2027
+
+Publisher: LOTIV
+Last Updated: December 9, 2026
+Contact Email: arvind7malviya@gmail.com
+1. Introduction
+LOTIV ("we", "our", or "us") respects your privacy. This Privacy Policy explains how the Hindi Panchang Calendar 2027 mobile application ("the App") accesses, collects, uses, stores, and shares information through its features and third-party services.
+
+The App provides Hindu Panchang and calendar information, monthly and yearly horoscopes, auspicious timings (Shubh Muhurat), festivals, holidays, solar and lunar eclipse information, and related content.
+
+The App is intended for a general audience and is primarily designed for users interested in Hindu calendar and Panchang information in India. It is not specifically designed or directed towards children. The App is initially intended for distribution through Google Play in India.
+
+2. Accounts and Personal Information
+The current version of the App does not require users to create an account, register, or sign in. The App does not directly ask users to provide their name, personal email address, phone number, home address, or password to use its main features. The App does not currently maintain a user profile system or a separate database of user accounts.
+
+However, third-party advertising and analytics services integrated into the App may automatically process technical, device, advertising, and usage-related information as described in this Policy.
+
+3. Information Collected and Processed
+A. Advertising and Device Information
+The App uses Appodeal SDK version 4.4.0 for advertising mediation and advertising services. The current Appodeal configuration includes Banner, Interstitial, Native, and MREC advertising formats.
+
+Appodeal and participating advertising partners may collect or process information such as:
+
+Android Advertising ID and other advertising or device identifiers.
+IP address.
+Device model and device type.
+Android operating system and technical device information.
+User-agent information.
+Internet connection type and network provider or carrier-related information, which may include MCC-MNC.
+Device memory, storage-related signals, and other technical performance information.
+Advertising impressions, clicks, and other advertising interactions.
+Technical diagnostics and advertising-related performance information.
+This information may be used for advertising selection, advertising auctions, ad delivery, measuring impressions and clicks, advertising performance analysis, fraud prevention, and improving advertising services.
+
+The App does not intentionally request precise GPS location through the AndroidManifest file reviewed for the current version. Advertising providers may use IP addresses and network information for general geographic estimation.
+
+B. Advertising Networks and Mediation Partners
+The current application build includes advertising network adapter libraries through Appodeal, BidMachine, and Bidon integrations. The advertising network integrations included in the current Gradle configuration are:
+
+Amazon Ads
+AppLovin
+BidMachine
+Bigo Ads
+Chartboost
+DT Exchange
+InMobi
+ironSource
+Meta Audience Network
+Mintegral
+MobileFuse
+Moloco
+MyTarget
+Ogury
+Pangle
+PubMatic
+Smaato
+Start.io
+TaurusX
+Unity Ads
+Verve
+Vungle
+Yandex
+VK Ads
+Zmaticoo
+The presence of these adapter libraries in the application build does not mean that every listed network is currently active or receives information from users. Only advertising networks enabled, configured, available, and selected for an advertising request may process relevant information.
+
+Network participation may depend on Appodeal's mediation settings, advertising format, network availability, and advertising demand. The Appodeal platform may also serve advertisements through its own advertising campaigns and backfill services. Each participating advertising network may process information according to its own privacy policy and data-handling practices.
+
+C. Firebase Analytics
+The App uses Google Analytics for Firebase. Google Analytics is enabled for the Firebase project associated with the App. Firebase Analytics automatically collects certain app usage and technical information without requiring manually written event-tracking code.
+
+Depending on the SDK configuration and device settings, this information may include:
+
+App launches, first-launch events, app openings, and updates.
+App lifecycle, session duration, and engagement information.
+App usage and interaction events.
+App-instance identifiers.
+Android Advertising ID, where available and permitted.
+App version, device model, and operating system information.
+Device language and technical configuration.
+General geographic information derived from network information, where available.
+This information may be used to understand general app usage, measure performance, prepare reports, and improve the App. The reviewed Kotlin source files do not contain manually implemented custom Analytics event logging through logEvent(), or manually configured Analytics user IDs or user properties. However, Firebase Analytics may automatically collect predefined events and properties.
+
+D. Firebase Firestore
+The App uses Google Firebase Firestore to retrieve monthly horoscope information. When a user selects a zodiac sign, the App requests the corresponding document from the Firestore collection named masik_phal. The selected zodiac identifier is used as the document ID for the request.
+
+This operation retrieves the relevant horoscope content. The reviewed implementation does not upload, update, or delete user information through this Firestore operation. The Firebase Firestore Android SDK may cache documents on the device to support offline access. Google Firebase may process technical information required to provide, maintain, and secure its services.
+
+E. Locally Stored App Content
+Articles, calendar information, festival details, images, and other bundled content are read from the App's internal assets. Reading this locally bundled content does not itself require sending that content to an external server.
+
+F. Chat Feature
+The current Chat feature provides a basic interface where users can enter questions and receive a predefined placeholder response. In the current implementation, chat messages are handled within the App's temporary interface state and are not transmitted to an external AI service or chatbot server. The current Chat feature does not provide an active AI-powered response service.
+
+If this functionality changes in a future version, this Privacy Policy will be updated accordingly.
+
+4. How Information Is Used
+Information processed through the App and its integrated services may be used for:
+
+Providing Panchang, calendar, horoscope, and other informational features.
+Retrieving monthly horoscope content from Firebase Firestore.
+Displaying and managing advertisements.
+Selecting and delivering advertisements and conducting advertising mediation.
+Measuring advertising impressions and interactions.
+Understanding general App usage and performance.
+Identifying technical issues and preventing invalid advertising activity.
+Maintaining and improving the App and its services.
+5. Third-Party Services and Information Sharing
+The App integrates third-party services to provide advertising, analytics, and cloud-based content retrieval. Relevant technical, device, advertising, and usage information may be processed by these providers as necessary to provide their services.
+
+A. Appodeal
+Appodeal provides advertising mediation and related advertising services and may work with advertising network partners to select, deliver, and measure advertisements.
+
+Appodeal Privacy Policy: https://www.appodeal.com/privacy-policy/
+
+B. Google Firebase
+The App uses Google Firebase services, including Firebase Analytics and Firebase Firestore.
+
+Google Privacy Policy: https://policies.google.com/privacy
+
+Firebase Privacy and Security Information: https://firebase.google.com/support/privacy
+
+C. Advertising Network Partners
+Advertising networks participating through Appodeal may process relevant information under their respective privacy policies and data-handling practices. The actual networks participating in advertising requests may change according to the App's mediation configuration and network availability. We do not control the independent privacy practices of third-party advertising providers.
+
+6. Android Permissions and Location Information
+The AndroidManifest file reviewed for the current App directly declares:
+
+INTERNET — allows the App and its integrated services to access the internet.
+ACCESS_NETWORK_STATE — allows the App to check the device's network connection state.
+The reviewed manifest does not directly declare GPS location, contacts, camera, microphone, SMS, or phonebook permissions. The App does not intentionally use precise GPS location for its current features.
+
+However, Firebase Analytics and advertising providers may process IP addresses and network-related information, which can be used to estimate general geographic information. Third-party SDKs may add additional permissions through Android's manifest-merging process. The final merged application manifest determines the complete permission set.
+
+7. Consent and Privacy Choices
+The App integrates the Appodeal SDK and its consent-management functionality. Consent forms or privacy notices may be presented when required by applicable regional requirements and the SDK's configuration. The information and choices presented may vary according to the user's location and applicable requirements.
+
+8. App Backup and Restore
+The App allows Android's system backup functionality. Depending on the user's device settings, Android version, and system backup rules, eligible application data may be backed up through supported Android backup services or transferred to another compatible device.
+
+The current backup configuration does not specify custom file inclusion or exclusion rules. Users can manage available backup settings through their Android device settings and Google Account.
+
+9. Data Retention and Deletion
+The App does not currently create user accounts or maintain personal user profiles. Locally bundled content remains part of the installed application. Firebase Firestore stores application horoscope content and may retain local cached copies of documents retrieved by the App.
+
+Advertising and analytics information may be retained by Appodeal, Google, and participating advertising partners according to their respective retention policies and applicable requirements. We do not control the independent retention practices of third-party providers.
+
+Users may contact us regarding privacy-related questions or requests concerning information directly handled by us. For information processed independently by third-party providers, users may also need to submit requests through the respective provider's privacy tools and procedures.
+
+Because the current App does not provide account registration, it does not currently have an in-app account deletion feature.
+
+10. Data Security
+We take reasonable measures to protect information handled through the App. The App uses established third-party services, including Appodeal and Google Firebase, to support advertising, analytics, and cloud-based content retrieval. These providers maintain their own technical and organizational security measures.
+
+Information transmitted through these services is subject to the security measures provided by the respective service providers. However, no method of electronic transmission or storage can be guaranteed to be completely secure.
+
+11. Children's Privacy
+The App is intended for a general audience and is not specifically designed or directed towards children. The App does not provide child-specific accounts or request children's personal profile information through its current main features.
+
+Advertising and analytics providers integrated into the App may process technical and advertising-related information as described in this Policy. Parents or legal guardians who have questions or concerns regarding information processed in connection with the App may contact us using the email address below.
+
+12. Third-Party Websites and External Links
+The App may provide links to external websites or services, including Instagram and Google Play. When users access external websites or services, their use is governed by the relevant provider's privacy policy and terms. We are not responsible for the privacy practices, content, or security of external websites and services.
+
+13. International Data Processing
+Although the App is initially intended for distribution in India, some third-party service providers and advertising partners may process information on servers located outside India. Such processing is governed by the respective providers' privacy policies, contractual obligations, and applicable data protection requirements.
+
+14. Privacy Requests and User Choices
+Users may contact us with privacy-related questions or requests concerning information directly handled by us. Depending on applicable laws, service-provider controls, and available device settings, users may also be able to manage the Android Advertising ID, advertising personalization settings, and consent choices presented through applicable service-provider mechanisms.
+
+Some information processed independently by third-party providers may need to be managed through their own privacy tools and procedures.
+
+15. Changes to This Privacy Policy
+We may update this Privacy Policy when the App, its features, integrated services, advertising partners, or data-handling practices change. When changes are made, the updated Policy will be published with a revised effective or updated date. Users are encouraged to review this page periodically.
+
+16. Contact Us
+For questions, concerns, or privacy-related requests regarding this Privacy Policy or the App, please contact:
+
+Publisher: LOTIV
+Application: Hindi Panchang Calendar 2027
+Email: arvind7malviya@gmail.com
+
+© 2026 LOTIV. All rights reserved.
